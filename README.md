@@ -118,7 +118,6 @@ This dashboard helps stakeholders to:
 **Himanshu Gupta**
 
 📧 himanshugupta2914@gmail.com  
-🔗 LinkedIn: www.linkedin.com/in/himanshugupta2914  
-💻 GitHub: https://github.com/himanshugupta1409  
+ 
 
 ---
